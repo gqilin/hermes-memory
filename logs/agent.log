@@ -1,0 +1,178 @@
+2026-04-27 11:30:55,842 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 11:30:55,846 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 11:30:55,920 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 11:30:55,998 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 11:34:43,754 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 11:34:43,755 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 11:34:43,825 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 11:34:43,850 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 11:34:46,309 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 11:34:48,458 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:34:48,912 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:34:49,869 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:34:49,983 INFO tools.tirith_security: tirith not found — downloading latest release for x86_64-unknown-linux-gnu...
+2026-04-27 11:34:55,855 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:34:56,076 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at http://127.0.0.1:3000/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 11:34:56,177 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:34:56,252 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at http://127.0.0.1:3000/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 11:34:57,867 ERROR [20260427_113447_51cc9d] root: 413 payload too large. Cannot compress further.
+2026-04-27 11:36:09,731 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:36:09,731 INFO agent.auxiliary_client: Auxiliary title_generation: using auto (qwen/qwen3-32b) at http://127.0.0.1:3000/v1/
+2026-04-27 11:36:23,149 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 11:36:23,150 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 11:36:23,227 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 11:36:23,254 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 11:36:25,444 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 11:36:27,021 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:36:27,431 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:36:28,257 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:36:53,594 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:36:53,792 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at http://127.0.0.1:3000/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 11:36:53,883 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:36:53,953 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at http://127.0.0.1:3000/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 11:36:55,299 ERROR [20260427_113626_44a05b] root: 413 payload too large. Cannot compress further.
+2026-04-27 11:37:29,513 ERROR [20260427_113724_6efbee] root: 413 payload too large. Cannot compress further.
+2026-04-27 11:43:36,111 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 11:43:36,111 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 11:43:36,186 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 11:43:36,212 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 11:43:38,270 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 11:43:39,899 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:43:40,298 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:43:41,139 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:43:47,311 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:43:47,518 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at http://127.0.0.1:3000/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 11:43:47,613 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:43:47,687 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at http://127.0.0.1:3000/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 11:43:49,014 ERROR [20260427_114339_388e41] root: 413 payload too large. Cannot compress further.
+2026-04-27 11:50:22,200 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 11:50:22,201 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 11:50:22,273 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 11:50:22,298 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 11:50:24,418 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 11:50:26,128 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:50:26,629 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:50:27,560 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:50:31,522 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:50:31,690 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at https://seven.elegant.js.cn/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 11:50:31,753 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:50:31,754 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at https://seven.elegant.js.cn/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 11:50:33,388 ERROR [20260427_115025_9ed3f8] root: 413 payload too large. Cannot compress further.
+2026-04-27 11:58:42,643 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 11:58:42,643 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 11:58:42,716 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 11:58:42,743 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 11:58:44,868 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 11:58:46,569 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:58:47,010 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:58:47,902 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 11:58:55,271 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:33:33,829 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 12:33:33,829 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 12:33:33,905 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 12:33:33,930 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 12:33:36,162 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 12:33:37,916 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:33:38,347 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:33:39,300 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:33:56,416 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:33:56,557 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:33:56,636 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at https://seven.elegant.js.cn/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:33:58,037 ERROR [20260427_123337_9fb0ed] root: 413 payload too large. Cannot compress further.
+2026-04-27 12:39:21,106 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 12:39:21,107 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 12:39:21,176 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 12:39:21,200 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 12:39:23,290 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 12:39:25,011 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (llama-3.3-70b-versatile)
+2026-04-27 12:39:25,453 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (llama-3.3-70b-versatile)
+2026-04-27 12:39:26,306 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (llama-3.3-70b-versatile)
+2026-04-27 12:40:09,717 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (llama-3.3-70b-versatile)
+2026-04-27 12:40:09,855 INFO agent.model_metadata: Could not detect context length for model 'llama-3.3-70b-versatile' at https://seven.elegant.js.cn/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:40:09,918 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (llama-3.3-70b-versatile)
+2026-04-27 12:40:09,919 INFO agent.model_metadata: Could not detect context length for model 'llama-3.3-70b-versatile' at https://seven.elegant.js.cn/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:40:11,226 ERROR [20260427_123924_23454c] root: 413 payload too large. Cannot compress further.
+2026-04-27 12:42:53,683 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 12:42:53,684 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 12:42:53,760 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 12:42:53,786 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 12:42:55,915 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 12:42:57,595 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (llama-3.1-8b-instant)
+2026-04-27 12:42:58,033 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (llama-3.1-8b-instant)
+2026-04-27 12:42:58,940 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (llama-3.1-8b-instant)
+2026-04-27 12:43:03,253 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (llama-3.1-8b-instant)
+2026-04-27 12:43:03,454 INFO agent.model_metadata: Could not detect context length for model 'llama-3.1-8b-instant' at https://seven.elegant.js.cn/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:43:03,509 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (llama-3.1-8b-instant)
+2026-04-27 12:43:03,510 INFO agent.model_metadata: Could not detect context length for model 'llama-3.1-8b-instant' at https://seven.elegant.js.cn/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:43:04,752 ERROR [20260427_124256_7dc5e8] root: 413 payload too large. Cannot compress further.
+2026-04-27 12:45:45,728 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 12:45:45,729 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 12:45:45,798 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 12:45:45,823 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 12:45:47,859 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 12:45:49,503 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:45:49,916 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:45:50,749 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:45:55,046 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:45:55,197 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at https://seven.elegant.js.cn/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:45:55,257 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (qwen/qwen3-32b)
+2026-04-27 12:45:55,258 INFO agent.model_metadata: Could not detect context length for model 'qwen/qwen3-32b' at https://seven.elegant.js.cn/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:46:08,378 ERROR [20260427_124548_694c5c] root: API call failed after 3 retries. HTTP 503: 当前分组 default 下对于模型 qwen/qwen3-32b 无可用渠道 (request id: 2026042712460836831201102967078) | provider=custom model=qwen/qwen3-32b msgs=2 tokens=~7,865
+2026-04-27 12:46:30,783 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 12:46:30,784 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 12:46:30,859 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 12:46:30,885 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 12:46:33,034 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 12:46:34,691 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (Qwen/Qwen3-32b)
+2026-04-27 12:46:35,100 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (Qwen/Qwen3-32b)
+2026-04-27 12:46:35,929 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (Qwen/Qwen3-32b)
+2026-04-27 12:46:40,681 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (Qwen/Qwen3-32b)
+2026-04-27 12:46:40,809 INFO agent.model_metadata: Could not detect context length for model 'Qwen/Qwen3-32b' at https://seven.elegant.js.cn/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:46:40,865 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (Qwen/Qwen3-32b)
+2026-04-27 12:46:40,866 INFO agent.model_metadata: Could not detect context length for model 'Qwen/Qwen3-32b' at https://seven.elegant.js.cn/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:46:53,455 ERROR [20260427_124634_60f9d8] root: API call failed after 3 retries. HTTP 503: 当前分组 default 下对于模型 Qwen/Qwen3-32b 无可用渠道 (request id: 2026042712465344618279598095062) | provider=custom model=Qwen/Qwen3-32b msgs=2 tokens=~7,865
+2026-04-27 12:47:57,149 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 12:47:57,150 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 12:47:57,222 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 12:47:57,247 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 12:47:59,343 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 12:48:01,001 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (Qwen/Qwen3-8B)
+2026-04-27 12:48:01,454 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (Qwen/Qwen3-8B)
+2026-04-27 12:48:02,306 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (Qwen/Qwen3-8B)
+2026-04-27 12:48:10,063 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (Qwen/Qwen3-8B)
+2026-04-27 12:48:10,202 INFO agent.model_metadata: Could not detect context length for model 'Qwen/Qwen3-8B' at https://seven.elegant.js.cn/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:48:10,262 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (Qwen/Qwen3-8B)
+2026-04-27 12:48:10,262 INFO agent.model_metadata: Could not detect context length for model 'Qwen/Qwen3-8B' at https://seven.elegant.js.cn/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:48:13,002 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (Qwen/Qwen3-8B)
+2026-04-27 12:48:13,002 INFO agent.auxiliary_client: Auxiliary title_generation: using auto (Qwen/Qwen3-8B) at https://seven.elegant.js.cn/v1/
+2026-04-27 12:48:37,975 INFO agent.auxiliary_client: Auxiliary title_generation: using auto (Qwen/Qwen3-8B) at https://seven.elegant.js.cn/v1/
+2026-04-27 12:49:44,416 INFO agent.auxiliary_client: Auxiliary title_generation: connection error on auto (Request timed out.), trying fallback
+2026-04-27 12:49:44,733 INFO agent.auxiliary_client: Auxiliary title_generation: connection error on auto — falling back to local/custom (seven-pool)
+2026-04-27 12:49:54,692 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 12:49:54,693 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 12:49:54,766 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 12:49:54,791 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 12:49:56,980 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 12:49:58,625 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (seven-pool)
+2026-04-27 12:49:59,037 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (seven-pool)
+2026-04-27 12:49:59,866 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (seven-pool)
+2026-04-27 12:50:04,521 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (seven-pool)
+2026-04-27 12:50:04,654 INFO agent.model_metadata: Could not detect context length for model 'seven-pool' at https://seven.elegant.js.cn/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:50:04,714 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (seven-pool)
+2026-04-27 12:50:04,715 INFO agent.model_metadata: Could not detect context length for model 'seven-pool' at https://seven.elegant.js.cn/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 12:50:07,684 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (seven-pool)
+2026-04-27 12:50:07,685 INFO agent.auxiliary_client: Auxiliary title_generation: using auto (seven-pool) at https://seven.elegant.js.cn/v1/
+2026-04-27 13:32:28,852 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-04-27 13:32:28,853 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-04-27 13:32:28,922 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-04-27 13:32:28,947 INFO hermes_cli.plugins: Plugin discovery complete: 5 found, 4 enabled
+2026-04-27 13:32:31,110 INFO run_agent: Loaded environment variables from /root/.hermes/.env
+2026-04-27 13:32:32,686 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (seven-pool)
+2026-04-27 13:32:33,104 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (seven-pool)
+2026-04-27 13:32:34,015 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (seven-pool)
+2026-04-27 13:32:41,525 INFO agent.auxiliary_client: Vision auto-detect: using main provider custom (seven-pool)
+2026-04-27 13:32:41,711 INFO agent.model_metadata: Could not detect context length for model 'seven-pool' at https://seven.elegant.js.cn/v1 — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 13:32:41,768 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (seven-pool)
+2026-04-27 13:32:41,769 INFO agent.model_metadata: Could not detect context length for model 'seven-pool' at https://seven.elegant.js.cn/v1/ — defaulting to 256,000 tokens (probe-down). Set model.context_length in config.yaml to override.
+2026-04-27 13:32:49,505 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (seven-pool)
+2026-04-27 13:32:49,507 INFO agent.auxiliary_client: Auxiliary title_generation: using auto (seven-pool) at https://seven.elegant.js.cn/v1/

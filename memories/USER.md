@@ -1,0 +1,1 @@
+User introduced himself as 柒林, the user's brother, and mentioned that the agent should be called 小柒 as a private assistant.

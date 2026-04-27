@@ -1,0 +1,8 @@
+11:36:08 ENTER: queued interrupt msg='🔌 Provider: custom  Model: qwen/qwen3-32b', agent_running=True
+11:36:08 ENTER: queued interrupt msg='🌐 Endpoint: http://127.0.0.1:3000/v1', agent_running=True
+11:36:08 ENTER: queued interrupt msg='📝 Error: HTTP 413: Request too large for model `qwen/qwen3-3', agent_running=True
+11:36:08 ENTER: queued interrupt msg="📋 Details: {'message': 'Request too large for model `qwen/qw", agent_running=True
+11:36:08 ENTER: queued interrupt msg='⏱️  Elapsed: 1.38s  Context: 2 msgs, ~7,865 tokens', agent_running=True
+11:36:08 ENTER: queued interrupt msg='⚠️  Request payload too large (413) — compression attempt 1/', agent_running=True
+11:36:08 ENTER: queued interrupt msg='❌ Payload too large and cannot compress further.', agent_running=True
+11:36:08 interrupt fired: msg='🔌 Provider: custom  Model: qwen/qwen3-32b', children=0, parent._interrupt=True

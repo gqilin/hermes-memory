@@ -1,0 +1,9 @@
+chat:
+  model: qwen/qwen3-32b
+  context_length: 2048
+  system_prompt: "你是一个简洁有用的AI助手，用中文简短回答用户问题。"
+
+code:
+  model: deepseek-coder-v2
+  context_length: 2048
+  system_prompt: "你是专业代码助手，简洁输出代码。"

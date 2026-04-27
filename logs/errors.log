@@ -1,0 +1,10 @@
+2026-04-27 11:34:57,867 ERROR [20260427_113447_51cc9d] root: 413 payload too large. Cannot compress further.
+2026-04-27 11:36:55,299 ERROR [20260427_113626_44a05b] root: 413 payload too large. Cannot compress further.
+2026-04-27 11:37:29,513 ERROR [20260427_113724_6efbee] root: 413 payload too large. Cannot compress further.
+2026-04-27 11:43:49,014 ERROR [20260427_114339_388e41] root: 413 payload too large. Cannot compress further.
+2026-04-27 11:50:33,388 ERROR [20260427_115025_9ed3f8] root: 413 payload too large. Cannot compress further.
+2026-04-27 12:33:58,037 ERROR [20260427_123337_9fb0ed] root: 413 payload too large. Cannot compress further.
+2026-04-27 12:40:11,226 ERROR [20260427_123924_23454c] root: 413 payload too large. Cannot compress further.
+2026-04-27 12:43:04,752 ERROR [20260427_124256_7dc5e8] root: 413 payload too large. Cannot compress further.
+2026-04-27 12:46:08,378 ERROR [20260427_124548_694c5c] root: API call failed after 3 retries. HTTP 503: 当前分组 default 下对于模型 qwen/qwen3-32b 无可用渠道 (request id: 2026042712460836831201102967078) | provider=custom model=qwen/qwen3-32b msgs=2 tokens=~7,865
+2026-04-27 12:46:53,455 ERROR [20260427_124634_60f9d8] root: API call failed after 3 retries. HTTP 503: 当前分组 default 下对于模型 Qwen/Qwen3-32b 无可用渠道 (request id: 2026042712465344618279598095062) | provider=custom model=Qwen/Qwen3-32b msgs=2 tokens=~7,865
